@@ -10,6 +10,10 @@ Type: Libre Caslon Text (statements, log entries) · Figtree (labels, navigation
 
 Rules of thumb: one colour per use; never recolour outside the palette; keep clear space of at least half the rocket's width around any mark; use the medium-weight rocket below 60px; A3 is for fabric, stamps and print pieces, C1 for everything digital and the wordmark.
 
+## Asset kit (21 Oct 2026)
+
+`kit/` is the distributable brand kit: every mark and lockup as SVG and PNG, icons and the share image, fonts (TTF + woff2), the guidelines as PDF and HTML, a README saying which file to use where, and a zip of the lot. Any file can be linked directly, e.g. https://unconventionalists.com/brand/kit/01-marks/badge-c1-slate.svg; the bundle is https://unconventionalists.com/brand/kit/unconventionalists-brand-kit-v1.0.zip. The same kit lives in Google Drive under 01 Brand & Design › Brand Assets. The SVGs in this folder remain the source; `kit/` is built from them (lockups outlined with fontTools + HarfBuzz, PNGs rendered headless and quantised to 8-bit).
+
 ## Guidelines
 
 `guidelines.html` is the brand guidelines document v1.0 (7 Oct 2026): marks, usage, colour, type, voice, motion, applications, taglines, templates. Served at https://unconventionalists.com/brand/guidelines.html (noindex).
