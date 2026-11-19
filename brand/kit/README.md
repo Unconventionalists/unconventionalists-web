@@ -64,5 +64,5 @@ Source of truth: https://github.com/Unconventionalists/unconventionalists-web (b
 
 - **v1.1, 19 Nov 2026:** the endorsement's mark is the rocket (medium cut), not C1, with the venture's number; the
   outlined word and the endorsement script added to 02; guidelines v1.1 (a Ventures chapter, ventures may have their own
-  lines, colour-pair contrast figures corrected) in 05.
+  lines, colour-pair contrast figures corrected, "Ltd" taken out until the company is registered) in 05.
 - **v1.0, 21 Oct 2026:** the first kit.
