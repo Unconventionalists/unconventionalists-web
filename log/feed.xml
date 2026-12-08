@@ -5,6 +5,27 @@
   <description>What happened, written down.</description>
   <language>en-gb</language>
   <item>
+    <title>Drawing the scenery live was too slow on a real phone.</title>
+    <link>https://unconventionalists.com/log/#entry-005</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-005</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Helmley shows a learner&#x27;s progress as a journey through a drawn scene. We tested two ways to draw it: everything live, or the still parts drawn once as images with only the moving parts live on top.&lt;/p&gt;&lt;p&gt;On a slowed-down phone in a test browser, live looked usable. On a real iPhone it ran at one to three frames a second, with stalls; the other way ran at 60. So we chose to draw the scenes once and keep them as images.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Helmley&#x27;s courses can now be browsed by goal.</title>
+    <link>https://unconventionalists.com/log/#entry-004</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-004</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;On 3 December Helmley got an Explore page: its courses grouped under the goals people come with, rather than one long list. Six goals have courses so far.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Helmley&#x27;s year-long test has started.</title>
+    <link>https://unconventionalists.com/log/#entry-003</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-003</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Helmley, an Unconventionalists company that makes online courses, began its one-year test on 1 December. It runs to 30 November 2027, and at the end of it we decide whether it carries on or stops.&lt;/p&gt;&lt;p&gt;Part of what it is judged on: whether people we don&#x27;t know sign up, keep going and finish.&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>A brand, a line, and this page.</title>
     <link>https://unconventionalists.com/log/#entry-002</link>
     <guid isPermaLink="true">https://unconventionalists.com/log/#entry-002</guid>

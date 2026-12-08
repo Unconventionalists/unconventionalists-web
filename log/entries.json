@@ -16,5 +16,34 @@
     "body": [
       "Two days on identity: the rocket redrawn from the original sketch, a mark with two orbits, two typefaces, five colours, and the line <i>Built so we can leave the room.</i> Then this site, designed and built with agents, decided by people. The first scan is being set up next."
     ]
+  },
+  {
+    "n": 3,
+    "date": "2026-12-01",
+    "about": "Helmley",
+    "title": "Helmley's year-long test has started.",
+    "body": [
+      "Helmley, an Unconventionalists company that makes online courses, began its one-year test on 1 December. It runs to 30 November 2027, and at the end of it we decide whether it carries on or stops.",
+      "Part of what it is judged on: whether people we don't know sign up, keep going and finish."
+    ]
+  },
+  {
+    "n": 4,
+    "date": "2026-12-03",
+    "about": "Helmley",
+    "title": "Helmley's courses can now be browsed by goal.",
+    "body": [
+      "On 3 December Helmley got an Explore page: its courses grouped under the goals people come with, rather than one long list. Six goals have courses so far."
+    ]
+  },
+  {
+    "n": 5,
+    "date": "2026-12-03",
+    "about": "Helmley",
+    "title": "Drawing the scenery live was too slow on a real phone.",
+    "body": [
+      "Helmley shows a learner's progress as a journey through a drawn scene. We tested two ways to draw it: everything live, or the still parts drawn once as images with only the moving parts live on top.",
+      "On a slowed-down phone in a test browser, live looked usable. On a real iPhone it ran at one to three frames a second, with stalls; the other way ran at 60. So we chose to draw the scenes once and keep them as images."
+    ]
   }
 ]
