@@ -21,9 +21,9 @@
     "n": 3,
     "date": "2026-12-01",
     "about": "Helmley",
-    "title": "Helmley's year-long test has started.",
+    "title": "Helmley's year-long test starts on 30 January.",
     "body": [
-      "Helmley, an Unconventionalists company that makes online courses, began its one-year test on 1 December. It runs to 30 November 2027, and at the end of it we decide whether it carries on or stops.",
+      "Helmley, an Unconventionalists company that makes online courses, begins its one-year test on 30 January 2027. At the end of it we decide whether it carries on or stops.",
       "Part of what it is judged on: whether people we don't know sign up, keep going and finish."
     ]
   },
@@ -44,6 +44,35 @@
     "body": [
       "Helmley shows a learner's progress as a journey through a drawn scene. We tested two ways to draw it: everything live, or the still parts drawn once as images with only the moving parts live on top.",
       "On a slowed-down phone in a test browser, live looked usable. On a real iPhone it ran at one to three frames a second, with stalls; the other way ran at 60. So we chose to draw the scenes once and keep them as images."
+    ]
+  },
+  {
+    "n": 6,
+    "date": "2026-12-10",
+    "about": "Helmley",
+    "title": "Making the city tilt crashed Safari on a real iPhone.",
+    "body": [
+      "We wanted the painted city to have depth: split into layers that move by different amounts as the phone tilts. The first way, bending the whole picture, made Safari on an iPhone throw the page away and reload it. Sliding the layers whole held up, but every picture and season then needed a lot more work to look right.",
+      "We weren't sure the tilt added enough to be worth it, so on 10 December we dropped it. The city stays still, and only its sky moves."
+    ]
+  },
+  {
+    "n": 7,
+    "date": "2026-12-11",
+    "about": "Helmley",
+    "title": "Helmley's courses now share one painted city.",
+    "body": [
+      "On 11 December every Helmley course moved onto a new theme, Night city: a painted picture of a city with its sky moving behind it, in place of the older drawn themes. Each learner rides the route as a tram, with their photo pinned above it.",
+      "The city has its own touches for the seasons, such as snow falling at Christmas."
+    ]
+  },
+  {
+    "n": 8,
+    "date": "2026-12-12",
+    "about": "Helmley",
+    "title": "Helmley's cards can now be folded and put in your own order.",
+    "body": [
+      "Since 12 December every card on a learner's pages folds away, and Helmley remembers which ones on their account. Arrange cards, at the bottom of a page, puts them in the order you want. The tours were updated to show both, and we checked it all on a real iPhone before it went out."
     ]
   }
 ]
