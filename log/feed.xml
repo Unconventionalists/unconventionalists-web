@@ -5,6 +5,27 @@
   <description>What happened, written down.</description>
   <language>en-gb</language>
   <item>
+    <title>A long course title pushed Helmley off an iPhone&#x27;s screen.</title>
+    <link>https://unconventionalists.com/log/#entry-011</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-011</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;For someone on two or more courses, one with a long title, Helmley&#x27;s Today page ran off the right of an iPhone&#x27;s screen, with its main button cut off. Safari seems to size the course picker to its longest title, and the rest of the page grew to match.&lt;/p&gt;&lt;p&gt;We saw it on a real iPhone on 17 December, and the fix went out the same afternoon, with a test that now checks for it.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Anyone can now report something on Helmley.</title>
+    <link>https://unconventionalists.com/log/#entry-010</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-010</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Since 15 December anyone who finds something on Helmley that shouldn&#x27;t be there can report it. We get an email within about an hour saying how many reports are new, but never what they say.&lt;/p&gt;&lt;p&gt;Since 16 December, when something is taken down, the person it belongs to is normally told by email what was removed and how to complain, but never who reported it.&lt;/p&gt;</description>
+  </item>
+  <item>
+    <title>Helmley is now listed in Claude&#x27;s directory.</title>
+    <link>https://unconventionalists.com/log/#entry-009</link>
+    <guid isPermaLink="true">https://unconventionalists.com/log/#entry-009</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;p&gt;Since 15 December Helmley has had its own page in Claude&#x27;s directory of connectors, so someone using Claude can find it there and connect it with one button.&lt;/p&gt;&lt;p&gt;Before, it meant copying an address into Claude and changing a setting by hand. That is still the way for the other AIs Helmley works with.&lt;/p&gt;</description>
+  </item>
+  <item>
     <title>Helmley&#x27;s cards can now be folded and put in your own order.</title>
     <link>https://unconventionalists.com/log/#entry-008</link>
     <guid isPermaLink="true">https://unconventionalists.com/log/#entry-008</guid>

@@ -74,5 +74,35 @@
     "body": [
       "Since 12 December every card on a learner's pages folds away, and Helmley remembers which ones on their account. Arrange cards, at the bottom of a page, puts them in the order you want. The tours were updated to show both, and we checked it all on a real iPhone before it went out."
     ]
+  },
+  {
+    "n": 9,
+    "date": "2026-12-15",
+    "about": "Helmley",
+    "title": "Helmley is now listed in Claude's directory.",
+    "body": [
+      "Since 15 December Helmley has had its own page in Claude's directory of connectors, so someone using Claude can find it there and connect it with one button.",
+      "Before, it meant copying an address into Claude and changing a setting by hand. That is still the way for the other AIs Helmley works with."
+    ]
+  },
+  {
+    "n": 10,
+    "date": "2026-12-16",
+    "about": "Helmley",
+    "title": "Anyone can now report something on Helmley.",
+    "body": [
+      "Since 15 December anyone who finds something on Helmley that shouldn't be there can report it. We get an email within about an hour saying how many reports are new, but never what they say.",
+      "Since 16 December, when something is taken down, the person it belongs to is normally told by email what was removed and how to complain, but never who reported it."
+    ]
+  },
+  {
+    "n": 11,
+    "date": "2026-12-17",
+    "about": "Helmley",
+    "title": "A long course title pushed Helmley off an iPhone's screen.",
+    "body": [
+      "For someone on two or more courses, one with a long title, Helmley's Today page ran off the right of an iPhone's screen, with its main button cut off. Safari seems to size the course picker to its longest title, and the rest of the page grew to match.",
+      "We saw it on a real iPhone on 17 December, and the fix went out the same afternoon, with a test that now checks for it."
+    ]
   }
 ]
